@@ -5,7 +5,7 @@ This plugin connects Claude Code to Growth OS by Exponic. It adds the Growth OS 
 ## Install
 
 ```
-/plugin marketplace add sweeetah/growthos-claude-plugin
+/plugin marketplace add exponic-ai/growthos-claude-plugin
 /plugin install growthos@growthos
 ```
 
