@@ -5,7 +5,7 @@ description: Work a Growth OS step from Claude Code by looping the task tools: s
 
 # Working the Growth OS task loop
 
-Use this when the user wants to move a Growth OS workstream forward from Claude Code. The work runs on the user's own Claude plan. Sign-in is through `/mcp`; the connector only shows the tools the user has allowed.
+Use this when the user wants to move a Growth OS workstream forward from Claude Code. The work runs on the user's own Claude plan. The user signs in to Growth OS once, when the connector first asks; it only shows the tools the user has allowed.
 
 ## The loop
 
@@ -19,7 +19,7 @@ Use this when the user wants to move a Growth OS workstream forward from Claude 
 
 ## Approvals
 
-Anything that sends, spends or publishes needs the user's approval. Never treat it as given. Tell the user an approval is open and that they approve it on exponic.ai, in their own account.
+Anything that sends, spends or publishes needs the user's approval. Never treat it as given. Tell the user an approval is open and that they approve it themselves, in their own Growth OS account.
 
 ## Keep to
 

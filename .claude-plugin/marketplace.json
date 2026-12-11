@@ -9,7 +9,7 @@
       "name": "growthos",
       "source": "./",
       "description": "Growth OS connector and task-loop skill for Claude Code.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
