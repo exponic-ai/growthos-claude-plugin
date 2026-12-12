@@ -1,5 +1,6 @@
 {
   "name": "exponic-growth-os",
+  "displayName": "Growth OS by Exponic",
   "version": "1.0.3",
   "description": "Use Growth OS from Claude Code: read your company's Growth OS work, propose drafts, follow the runs you start, and answer the tasks Growth OS hands to Claude.",
   "author": {
@@ -7,5 +8,16 @@
   },
   "homepage": "https://exponic.ai",
   "license": "MIT",
-  "privacyPolicyUrl": "https://exponic.ai/legal/privacy"
+  "privacyPolicyUrl": "https://exponic.ai/legal/privacy",
+  "repository": "https://github.com/exponic-ai/growthos-claude-plugin",
+  "supportUrl": "mailto:support@exponic.ai",
+  "documentationUrl": "https://exponic.ai/llms.txt",
+  "termsOfServiceUrl": "https://exponic.ai/legal/terms",
+  "keywords": [
+    "growth",
+    "strategy",
+    "marketing",
+    "sales",
+    "funding"
+  ]
 }
