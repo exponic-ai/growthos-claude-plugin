@@ -21,7 +21,7 @@ Run `/mcp` in Claude Code, pick `growthos`, and sign in with your Exponic accoun
 
 ## Cost and payment
 
-The work runs on your own Claude plan. Payment for Growth OS itself is handled on exponic.ai. Approvals for anything that sends, spends or publishes are given on exponic.ai.
+A step runs inside Growth OS. Payment for Growth OS itself is handled on exponic.ai. Approvals for anything that sends, spends or publishes are given on exponic.ai.
 
 ## Privacy
 
