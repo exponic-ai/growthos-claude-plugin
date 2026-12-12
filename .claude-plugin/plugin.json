@@ -1,6 +1,6 @@
 {
-  "name": "growthos",
-  "version": "1.0.2",
+  "name": "exponic-growth-os",
+  "version": "1.0.3",
   "description": "Use Growth OS from Claude Code: read your company's Growth OS work, propose drafts, follow the runs you start, and answer the tasks Growth OS hands to Claude.",
   "author": {
     "name": "Exponic"
