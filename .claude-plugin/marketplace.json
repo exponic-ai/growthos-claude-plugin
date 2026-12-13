@@ -9,7 +9,7 @@
       "name": "exponic-growth-os",
       "source": "./",
       "description": "Growth OS connector and task-loop skill for Claude Code.",
-      "version": "1.0.3"
+      "version": "1.0.4"
     }
   ]
 }
