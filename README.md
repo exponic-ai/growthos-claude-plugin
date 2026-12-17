@@ -1,6 +1,6 @@
 # Growth OS for Claude Code
 
-This plugin connects Claude Code to Growth OS by Exponic. It adds the Growth OS connector and a short skill for working the task loop: start a step, list its tasks, answer each one in the form it asks for, submit, and read the result.
+This plugin connects Claude Code to Growth OS by Exponic. It adds the Growth OS connector and a short skill for reading your company's Growth OS work: strategy, board preparation, deliverables, approvals waiting, campaign status, Grade and funding route. Every tool the skill uses only reads.
 
 ## Install
 
@@ -21,7 +21,7 @@ Run `/mcp` in Claude Code, pick `growthos`, and sign in with your Exponic accoun
 
 ## Cost and payment
 
-A step runs inside Growth OS. Payment for Growth OS itself is handled on exponic.ai. Approvals for anything that sends, spends or publishes are given on exponic.ai.
+Reading costs nothing extra. Payment for Growth OS itself is handled on exponic.ai. Approvals are given by a named person on exponic.ai, never from Claude.
 
 ## Privacy
 
