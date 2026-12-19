@@ -1,0 +1,26 @@
+---
+name: growthos-cards
+description: "Do a Growth OS step on your own Claude: answer the step's card in its form, send it, and fix it when Growth OS asks. Use when the user asks to work on a Growth OS run, or a run waits for a card."
+---
+
+# Answering Growth OS cards
+
+Some Growth OS steps can be done by you, on the user's own Claude, instead of on Growth OS. Such a step waits as a card: a short task with questions and a form for the answer. The card waits with no time limit.
+
+Use only the tools and inputs the connector lists. Never invent a tool, an input or a field.
+
+## The loop
+
+1. List the run's open tasks with `growthos_list_tasks` (give the run id when you have it).
+2. Take one card. Read its questions and its form. If the card says it has inputs, read them with `growthos_read_task_inputs`.
+3. Write the answer in the card's form: the same field names, the listed choices only, nothing extra.
+4. Send it with `growthos_submit_task_answer`.
+5. List the tasks again.
+
+## When Growth OS answers back
+
+- **Redo:** the answer comes back with lines that say what to fix. Fix those parts and send again.
+- **Too large:** if the answer is refused as too large, nothing changed. Tell the user and stop.
+- **Stop and tell the user** when the run waits for a person, when the run has ended, or when a card is parked. Give the user the notice Growth OS returned, in its own words.
+
+Approvals are given by a named person in Growth OS, never from Claude. Write only what the card asks for, from what the user and the card give you.

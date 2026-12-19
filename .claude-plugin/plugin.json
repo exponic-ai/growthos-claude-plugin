@@ -1,7 +1,7 @@
 {
   "name": "exponic-growth-os",
   "displayName": "Growth OS by Exponic",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "description": "Read your company's Growth OS work from Claude Code: strategy, board preparation, deliverables, approvals waiting, campaign status, Grade and funding route.",
   "author": {
     "name": "Exponic"
