@@ -20,7 +20,7 @@ Use only the tools and inputs the connector lists. Never invent a tool, an input
 ## When Growth OS answers back
 
 - **Redo:** after you send, list the tasks again. If the card is back with lines that say what to fix, fix those parts and send again. If it still shows as answered, wait a little and list again.
-- **Too large:** if the answer is refused as too large, nothing changed. Tell the user and stop.
+- **Too large:** if the answer is refused as too large, nothing changed. If the tool offers to take the answer in parts, send it part by part as the tool's own description says, then submit the parts. Otherwise tell the user and stop.
 - **Stop and tell the user** when the run waits for a person, when the run has ended, or when a card is parked. Give the user the notice Growth OS returned, in its own words.
 
 Approvals are given by a named person in Growth OS, never from Claude. Write only what the card asks for, from what the user and the card give you.
