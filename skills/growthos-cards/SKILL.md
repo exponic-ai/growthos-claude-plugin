@@ -17,6 +17,15 @@ Use only the tools and inputs the connector lists. Never invent a tool, an input
 4. Send it with `growthos_submit_task_answer`.
 5. List the tasks again.
 
+## Reading cards
+
+Some cards ask you to read one of the user's documents whole and write notes on it. The card names the document, its content hash, which part to read and how many notes it wants.
+
+- **Read all of it.** Read the named part from beginning to end. If the card says you may use a local copy, use the user's local file only when its SHA-256 equals the card's content hash; otherwise read the copy the inputs tool serves, from the first offset until there is no next offset.
+- **Write the notes the card asks for.** Connected notes, each with what it is about, where in the document it is found and the note itself. Keep names, numbers with what they measure, dates, and the row and column labels of a table. Cover every tenth of the part. Copy every number exactly as the document writes it; never compute, round or add one.
+- **Send one note per part** as the card's limits say, then submit the parts once.
+- **Redo:** if the card comes back naming a number that is not in the document or a tenth with no note, fix exactly those and send again.
+
 ## When Growth OS answers back
 
 - **Redo:** after you send, list the tasks again. If the card is back with lines that say what to fix, fix those parts and send again. If it still shows as answered, wait a little and list again.
