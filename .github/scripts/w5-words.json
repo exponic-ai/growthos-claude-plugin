@@ -1,0 +1,656 @@
+{
+ "note": "Generated from @exponic/contracts by scripts/d90/plugin-words.ts (exponic repo). Do not edit by hand.",
+ "patterns": [
+  {
+   "why": "internal step id",
+   "source": "\\be1\\.[a-z]+\\.[a-z0-9_]+\\b",
+   "flags": ""
+  },
+  {
+   "why": "method name VGM",
+   "source": "\\bVGM\\b",
+   "flags": ""
+  },
+  {
+   "why": "module citation",
+   "source": "\\bM[0-9]\\b",
+   "flags": ""
+  },
+  {
+   "why": "section sign",
+   "source": "§",
+   "flags": ""
+  },
+  {
+   "why": "Schedule 4",
+   "source": "\\bSchedule 4\\b",
+   "flags": "i"
+  },
+  {
+   "why": "module number",
+   "source": "\\bmodule \\d",
+   "flags": "i"
+  },
+  {
+   "why": "method name VALVE",
+   "source": "\\bVALVE\\b",
+   "flags": ""
+  },
+  {
+   "why": "method name OVV",
+   "source": "\\bOVV\\b",
+   "flags": ""
+  },
+  {
+   "why": "method name 8SQ",
+   "source": "\\b8SQ\\b",
+   "flags": "i"
+  },
+  {
+   "why": "method name PESO",
+   "source": "\\bPESO\\b",
+   "flags": ""
+  },
+  {
+   "why": "Path-to-X",
+   "source": "\\bPath-to-X\\b",
+   "flags": "i"
+  },
+  {
+   "why": "heatmap",
+   "source": "\\bheatmaps?\\b",
+   "flags": "i"
+  },
+  {
+   "why": "DAG",
+   "source": "\\bDAG\\b",
+   "flags": ""
+  },
+  {
+   "why": "node",
+   "source": "\\bnodes?\\b",
+   "flags": "i"
+  },
+  {
+   "why": "score word",
+   "source": "\\bscor(e|ed|es|ing)\\b",
+   "flags": "i"
+  },
+  {
+   "why": "score fraction",
+   "source": "\\b\\d+(\\.\\d+)?\\s*\\/\\s*(10|100)\\b",
+   "flags": ""
+  },
+  {
+   "why": "bare decimal",
+   "source": "(?<!(?:NOK|EUR|USD|SEK|DKK|GBP|kr|€|\\$|£)\\s?)\\b0\\.\\d+\\b(?!\\s*(?:%|percent|prosent|bn\\b|billion|mrd|milliard|million|mill|mn\\b|m\\b|k\\b|NOK|EUR|USD|SEK|DKK|GBP|kr\\b))",
+   "flags": "i"
+  },
+  {
+   "why": "engine",
+   "source": "(?<!\\b(?:search|answer|recommendation|game)[ -])\\bengines?\\b",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Intake classification (decided vs derived)\"",
+   "source": "(^|\\W)Intake classification \\(decided vs derived\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"BLOCKING pre-flight: phase + trajectory\"",
+   "source": "(^|\\W)BLOCKING pre-flight: phase \\+ trajectory(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"10 Diagnostic Questions\"",
+   "source": "(^|\\W)10 Diagnostic Questions(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Anchor Questions\"",
+   "source": "(^|\\W)Anchor Questions(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategic Context Card\"",
+   "source": "(^|\\W)Strategic Context Card(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Vicious Cycle Heatmap\"",
+   "source": "(^|\\W)Vicious Cycle Heatmap(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Readiness assessment (Pre-Seed/Creation)\"",
+   "source": "(^|\\W)Readiness assessment \\(Pre-Seed\\/Creation\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Capital Readiness Diagnostic\"",
+   "source": "(^|\\W)Capital Readiness Diagnostic(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Ecosystem Readiness Diagnostic\"",
+   "source": "(^|\\W)Ecosystem Readiness Diagnostic(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Root cause synthesis\"",
+   "source": "(^|\\W)Root cause synthesis(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Valve Priority\"",
+   "source": "(^|\\W)Valve Priority(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Module activation sequence\"",
+   "source": "(^|\\W)Module activation sequence(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Day-1 Hypothesis Pack\"",
+   "source": "(^|\\W)Day-1 Hypothesis Pack(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Challenge upstream\"",
+   "source": "(^|\\W)Challenge upstream(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategic issue tree (root question)\"",
+   "source": "(^|\\W)Strategic issue tree \\(root question\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Dossier executive summary\"",
+   "source": "(^|\\W)Dossier executive summary(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M1 dossier\"",
+   "source": "(^|\\W)M1 dossier(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Diagnosis chapter writer\"",
+   "source": "(^|\\W)Diagnosis chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M1 Diagnosis review gate\"",
+   "source": "(^|\\W)M1 Diagnosis review gate(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"ICP definition\"",
+   "source": "(^|\\W)ICP definition(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Value Proposition Canvas\"",
+   "source": "(^|\\W)Value Proposition Canvas(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Competitive Scorecard\"",
+   "source": "(^|\\W)Competitive Scorecard(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Offering Inventory\"",
+   "source": "(^|\\W)Offering Inventory(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Segment / Capital / Ecosystem Universe\"",
+   "source": "(^|\\W)Segment \\/ Capital \\/ Ecosystem Universe(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Consumer Segment Profiles\"",
+   "source": "(^|\\W)Consumer Segment Profiles(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Cross-Side Reach Test\"",
+   "source": "(^|\\W)Cross-Side Reach Test(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Market hypothesis updates\"",
+   "source": "(^|\\W)Market hypothesis updates(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Market chapter writer\"",
+   "source": "(^|\\W)Market chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 Market review gate\"",
+   "source": "(^|\\W)M2 Market review gate(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Segment Plays\"",
+   "source": "(^|\\W)Segment Plays(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategic Objective Cards\"",
+   "source": "(^|\\W)Strategic Objective Cards(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"GTM motion (§7.TG two-GTM split) + Path-to-X mode tagging\"",
+   "source": "(^|\\W)GTM motion \\(§7\\.TG two-GTM split\\) \\+ Path-to-X mode tagging(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Offer Architecture\"",
+   "source": "(^|\\W)Offer Architecture(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 Product & USP (§4c)\"",
+   "source": "(^|\\W)M3 Product & USP \\(§4c\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 Capital Strategy Package\"",
+   "source": "(^|\\W)M3 Capital Strategy Package(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 Ecosystem Strategy\"",
+   "source": "(^|\\W)M3 Ecosystem Strategy(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 Growth Plan\"",
+   "source": "(^|\\W)M3 Growth Plan(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 Growth Cycle Roadmap\"",
+   "source": "(^|\\W)M3 Growth Cycle Roadmap(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"North Star Idea\"",
+   "source": "(^|\\W)North Star Idea(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Dual-Output A/B (internal + client)\"",
+   "source": "(^|\\W)Dual-Output A\\/B \\(internal \\+ client\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 Strategy synthesis\"",
+   "source": "(^|\\W)M3 Strategy synthesis(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Marketing Mix Architect (M6b — channels + PESO + budget split)\"",
+   "source": "(^|\\W)Marketing Mix Architect \\(M6b — channels \\+ PESO \\+ budget split\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 8SQ diagnostic\"",
+   "source": "(^|\\W)M3 8SQ diagnostic(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 hypothesis updates\"",
+   "source": "(^|\\W)M3 hypothesis updates(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategy chapter writer\"",
+   "source": "(^|\\W)Strategy chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 Strategy review gate\"",
+   "source": "(^|\\W)M3 Strategy review gate(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"OVV (Originality · Vividness · Virtue) gate\"",
+   "source": "(^|\\W)OVV \\(Originality · Vividness · Virtue\\) gate(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Communication Platform\"",
+   "source": "(^|\\W)Communication Platform(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Ghost Storyline\"",
+   "source": "(^|\\W)Ghost Storyline(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Brand Architecture\"",
+   "source": "(^|\\W)Brand Architecture(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Cold Dossier\"",
+   "source": "(^|\\W)Cold Dossier(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Recognition Moment\"",
+   "source": "(^|\\W)Recognition Moment(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Brand Discovery (Layer 1)\"",
+   "source": "(^|\\W)Brand Discovery \\(Layer 1\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategic Brand Identity Platform (Layer 2)\"",
+   "source": "(^|\\W)Strategic Brand Identity Platform \\(Layer 2\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Brand Identity Prism (Layer 3)\"",
+   "source": "(^|\\W)Brand Identity Prism \\(Layer 3\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Brand Essence / Need–Value Diamond (Layer 4)\"",
+   "source": "(^|\\W)Brand Essence \\/ Need–Value Diamond \\(Layer 4\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Brand in Growth Phases (Layer 7)\"",
+   "source": "(^|\\W)Brand in Growth Phases \\(Layer 7\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Brand Design & Manual (Layer 8)\"",
+   "source": "(^|\\W)Brand Design & Manual \\(Layer 8\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 Communicative USP\"",
+   "source": "(^|\\W)M4 Communicative USP(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 Categorisation-Error-Test (simulated)\"",
+   "source": "(^|\\W)M4 Categorisation-Error-Test \\(simulated\\)(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 hypothesis updates\"",
+   "source": "(^|\\W)M4 hypothesis updates(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Brand chapter writer\"",
+   "source": "(^|\\W)Brand chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 Brand review gate\"",
+   "source": "(^|\\W)M4 Brand review gate(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategy Confidence scoring\"",
+   "source": "(^|\\W)Strategy Confidence scoring(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategy coherence check\"",
+   "source": "(^|\\W)Strategy coherence check(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Synthesis chapter writer\"",
+   "source": "(^|\\W)Synthesis chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategy Confidence gate\"",
+   "source": "(^|\\W)Strategy Confidence gate(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategy freeze approval\"",
+   "source": "(^|\\W)Strategy freeze approval(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Publish & Cascade approval\"",
+   "source": "(^|\\W)Publish & Cascade approval(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"StrategyPackage v2 publish\"",
+   "source": "(^|\\W)StrategyPackage v2 publish(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Publish chapter writer\"",
+   "source": "(^|\\W)Publish chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Strategy Motion scorecard\"",
+   "source": "(^|\\W)Strategy Motion scorecard(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Outcome scorecard & strategy memory\"",
+   "source": "(^|\\W)Outcome scorecard & strategy memory(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Motion chapter writer\"",
+   "source": "(^|\\W)Motion chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"Cycle chapter writer\"",
+   "source": "(^|\\W)Cycle chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "internal workstream code",
+   "source": "\\bE[1-9](?:\\.\\d)?\\b",
+   "flags": ""
+  },
+  {
+   "why": "internal method code",
+   "source": "\\bM[0-8]p?\\b",
+   "flags": ""
+  },
+  {
+   "why": "requirement or work-package number",
+   "source": "\\b(?:[SDTA]\\d{1,3}-?R\\d{1,3}|[SDT]\\d{1,3}|R\\d{1,3})\\b",
+   "flags": ""
+  },
+  {
+   "why": "file path",
+   "source": "(?:^|[\\s(`'\"])(?:apps|packages|services|docs|scripts)\\/[\\w./-]+",
+   "flags": ""
+  },
+  {
+   "why": "file name",
+   "source": "\\b[\\w-]+\\.(?:tsx?|mjs|md|json|sql|py)\\b",
+   "flags": ""
+  },
+  {
+   "why": "method reference",
+   "source": "\\b(?:VGM|vgm_methodology|02_vgm)\\b|(?<!(?:loven|lova|Act|act)\\s?)§\\s?\\d",
+   "flags": ""
+  },
+  {
+   "why": "internal architecture word",
+   "source": "\\b(?:engines?|modules?|capabilit(?:y|ies)|motor(?:en|er|ene)?|modul(?:en|er|ene)?)\\b",
+   "flags": "i"
+  },
+  {
+   "why": "internal architecture word",
+   "source": "\\p{L}+(?:motor|modul)(?:en|er|ene)?(?!\\p{L})",
+   "flags": "iu"
+  },
+  {
+   "why": "the wrong product name",
+   "source": "\\bScale OS\\b",
+   "flags": ""
+  },
+  {
+   "why": "node or field id",
+   "source": "\\b[a-z][a-z0-9]*_[a-z0-9_]+\\b",
+   "flags": ""
+  },
+  {
+   "why": "internal type name",
+   "source": "\\b(?!(?:LinkedIn|HubSpot|YouTube|TikTok|InMail|WordPress|PowerPoint|SharePoint|GitHub|OpenAI|WhatsApp|PayPal|McKinsey|JavaScript|TechNord|BuildSpec)\\b)[A-Z][a-z]+(?:[A-Z][a-z0-9]*)+\\b",
+   "flags": ""
+  },
+  {
+   "why": "code identifier",
+   "source": "\\b(?!(?:iPhone|iPad|iOS|macOS|eBay)\\b)[a-z]+[A-Z][a-zA-Z0-9]*\\b",
+   "flags": ""
+  },
+  {
+   "why": "unrendered message text",
+   "source": "\\{\\s*[A-Za-z]\\w*\\s*(?:,\\s*(?:plural|select|selectordinal)\\b|\\})",
+   "flags": ""
+  },
+  {
+   "why": "an e-mail address",
+   "source": "[\\w.+-]+@[\\w-]+\\.[\\w.-]+",
+   "flags": ""
+  },
+  {
+   "why": "internal step id",
+   "source": "\\be[1-9]\\.[a-z_]+\\.[a-z0-9_]+\\b",
+   "flags": ""
+  },
+  {
+   "why": "module citation",
+   "source": "\\bM[0-9]\\b",
+   "flags": ""
+  },
+  {
+   "why": "section sign",
+   "source": "§",
+   "flags": ""
+  },
+  {
+   "why": "internal workstream code",
+   "source": "\\bE[1-9]\\b",
+   "flags": ""
+  }
+ ],
+ "words": [
+  "capital_readiness_diagnostic",
+  "causal_chain",
+  "e1.brand.architecture",
+  "e1.brand.categorisation_test",
+  "e1.brand.cold_dossier",
+  "e1.brand.communication_platform",
+  "e1.brand.communicative_usp",
+  "e1.brand.design_manual",
+  "e1.brand.discovery",
+  "e1.brand.essence",
+  "e1.brand.gate",
+  "e1.brand.ghost_storyline",
+  "e1.brand.growth_phases",
+  "e1.brand.hypotheses",
+  "e1.brand.identity_platform",
+  "e1.brand.ovv_gate",
+  "e1.brand.prism",
+  "e1.brand.recognition_moment",
+  "e1.brand.report",
+  "e1.diagnose.anchor_qs",
+  "e1.diagnose.capital_readiness",
+  "e1.diagnose.causal_chain",
+  "e1.diagnose.challenge_upstream",
+  "e1.diagnose.context_card",
+  "e1.diagnose.diagnostic_qs",
+  "e1.diagnose.dossier",
+  "e1.diagnose.ecosystem_readiness",
+  "e1.diagnose.executive_summary",
+  "e1.diagnose.followups",
+  "e1.diagnose.gate",
+  "e1.diagnose.heatmap",
+  "e1.diagnose.hypotheses",
+  "e1.diagnose.intake",
+  "e1.diagnose.issue_tree",
+  "e1.diagnose.module_sequence",
+  "e1.diagnose.preflight_gate",
+  "e1.diagnose.readiness",
+  "e1.diagnose.report",
+  "e1.diagnose.root_cause",
+  "e1.diagnose.valve",
+  "e1.execute.motion_scorecard",
+  "e1.execute.report",
+  "e1.learn.outcome_scorecard",
+  "e1.learn.report",
+  "e1.market.capital_universe",
+  "e1.market.competitive",
+  "e1.market.consumer_profile",
+  "e1.market.cross_side_reach",
+  "e1.market.ecosystem_universe",
+  "e1.market.entry_map",
+  "e1.market.gate",
+  "e1.market.hypotheses",
+  "e1.market.icp",
+  "e1.market.offering_inventory",
+  "e1.market.report",
+  "e1.market.segment_universe",
+  "e1.market.sizing",
+  "e1.market.trends",
+  "e1.market.vpc",
+  "e1.package.coherence",
+  "e1.package.freeze_gate",
+  "e1.package.publish_gate",
+  "e1.package.publish_report",
+  "e1.package.score_gate",
+  "e1.package.scoring",
+  "e1.package.strategy_package",
+  "e1.package.synthesis_report",
+  "e1.strategy.capital_strategy",
+  "e1.strategy.dual_output",
+  "e1.strategy.ecosystem_strategy",
+  "e1.strategy.eight_questions",
+  "e1.strategy.gate",
+  "e1.strategy.growth_plan",
+  "e1.strategy.gtm",
+  "e1.strategy.hypotheses",
+  "e1.strategy.marketing_mix",
+  "e1.strategy.north_star",
+  "e1.strategy.objectives",
+  "e1.strategy.offer_architecture",
+  "e1.strategy.product_usp",
+  "e1.strategy.report",
+  "e1.strategy.roadmap",
+  "e1.strategy.segment_plays",
+  "e1.strategy.synthesis",
+  "ecosystem_readiness_diagnostic",
+  "investor_vcp",
+  "module_sequence",
+  "strategic_context_card",
+  "valve_bearing",
+  "valve_id",
+  "valve_priority",
+  "valve_priority_matrix",
+  "vicious_cycle_heatmap",
+  "vicious_cycle_id"
+ ]
+}

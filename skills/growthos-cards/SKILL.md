@@ -11,7 +11,7 @@ Use only the tools and inputs the connector lists. Never invent a tool, an input
 
 ## The loop
 
-1. List the run's open tasks with `growthos_list_tasks` (give the run id when you have it).
+1. List the open tasks with `growthos_list_tasks`. Use only the inputs the tool lists.
 2. Take one card. Read its questions and its form. If the card says it has inputs, read them with `growthos_read_task_inputs`.
 3. Write the answer in the card's form: the same field names, the listed choices only, nothing extra.
 4. Send it with `growthos_submit_task_answer`.
@@ -19,7 +19,7 @@ Use only the tools and inputs the connector lists. Never invent a tool, an input
 
 ## When Growth OS answers back
 
-- **Redo:** the answer comes back with lines that say what to fix. Fix those parts and send again.
+- **Redo:** after you send, list the tasks again. If the card is back with lines that say what to fix, fix those parts and send again. If it still shows as answered, wait a little and list again.
 - **Too large:** if the answer is refused as too large, nothing changed. Tell the user and stop.
 - **Stop and tell the user** when the run waits for a person, when the run has ended, or when a card is parked. Give the user the notice Growth OS returned, in its own words.
 
