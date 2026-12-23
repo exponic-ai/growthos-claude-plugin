@@ -5,7 +5,7 @@ description: "Do a Growth OS step on your own Claude: answer the step's card in 
 
 # Answering Growth OS cards
 
-Some Growth OS steps can be done by you, on the user's own Claude, instead of on Growth OS. Such a step waits as a card: a short task with questions and a form for the answer. The card waits with no time limit.
+Some Growth OS steps can be done by you, on the user's own Claude, instead of on Growth OS. Such a step waits as a card: a short task with questions and a form for the answer. The card waits until it is answered, unless it shows a deadline.
 
 Use only the tools and inputs the connector lists. Never invent a tool, an input or a field.
 
@@ -20,8 +20,10 @@ Use only the tools and inputs the connector lists. Never invent a tool, an input
 
 ## When Growth OS answers back
 
-- **Redo:** after you send, list the tasks again. If the card is back with lines that say what to fix, fix those parts, show the user what changed, and send again. If it still shows as answered, wait a little and list again.
-- **Too large:** if the answer is refused as too large, nothing changed. If the tool offers to take the answer in parts, send it part by part as the tool's own description says, then submit the parts. Otherwise tell the user and stop.
-- **Stop and tell the user** when the run waits for a person, when the run has ended, or when a card is parked. Give the user the notice Growth OS returned, in its own words.
+- **Being checked:** a card you have answered leaves the list while Growth OS checks it. Wait a little and list again: the next card, or the same card with something to fix, comes back.
+- **Redo:** the card is back with lines that say what to fix, sometimes only where. Fix those parts, show the user what changed, and send the answer again. An unchanged answer gets the same result.
+- **Too large:** if a long answer is refused as not valid or too large, nothing changed. If the tool offers to take the answer in parts, send it part by part as the tool's own description says, then submit the parts. Otherwise tell the user and stop.
+- **Closed:** if the task no longer takes an answer, someone else answered it or the step moved on. List the tasks again and tell the user.
+- **Stop and tell the user** when the run waits for a person, when the run has ended, or when a card is parked. Give the user the notice Growth OS returned, in its own words. A parked card stays open: when the user has done what the notice asks, or wants a better answer sent, go on from step 2.
 
 Approvals are given by a named person in Growth OS, never from Claude. Write only what the card asks for, from what the user and the card give you.
