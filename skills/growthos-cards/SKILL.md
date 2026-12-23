@@ -11,15 +11,16 @@ Use only the tools and inputs the connector lists. Never invent a tool, an input
 
 ## The loop
 
-1. List the open tasks with `growthos_list_tasks`. Use only the inputs the tool lists.
-2. Take one card. Read its questions and its form. If the card says it has inputs, read them with `growthos_read_task_inputs`.
+1. List the open tasks with growthos_list_tasks. Use only the inputs the tool lists.
+2. Take one card. Read its questions and its form. If the card says it has inputs, read them with growthos_read_task_inputs.
 3. Write the answer in the card's form: the same field names, the listed choices only, nothing extra.
-4. Send it with `growthos_submit_task_answer`.
-5. List the tasks again.
+4. Show the user the draft in plain words and ask whether to send it. Change what they want changed.
+5. When they say yes, send it with growthos_submit_task_answer.
+6. List the tasks again. Tell the user what was accepted, what comes next, and whether a named person now has to confirm in Growth OS.
 
 ## When Growth OS answers back
 
-- **Redo:** after you send, list the tasks again. If the card is back with lines that say what to fix, fix those parts and send again. If it still shows as answered, wait a little and list again.
+- **Redo:** after you send, list the tasks again. If the card is back with lines that say what to fix, fix those parts, show the user what changed, and send again. If it still shows as answered, wait a little and list again.
 - **Too large:** if the answer is refused as too large, nothing changed. If the tool offers to take the answer in parts, send it part by part as the tool's own description says, then submit the parts. Otherwise tell the user and stop.
 - **Stop and tell the user** when the run waits for a person, when the run has ended, or when a card is parked. Give the user the notice Growth OS returned, in its own words.
 

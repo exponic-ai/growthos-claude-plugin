@@ -232,6 +232,46 @@
    "flags": "i"
   },
   {
+   "why": "step label \"M2 issue tree and mapping bridge\"",
+   "source": "(^|\\W)M2 issue tree and mapping bridge(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 segments, competitors and hypotheses on the record's form\"",
+   "source": "(^|\\W)M2 segments, competitors and hypotheses on the record's form(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 value proposition and win/loss on the record's form\"",
+   "source": "(^|\\W)M2 value proposition and win\\/loss on the record's form(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 sources, industry pack and contradictions\"",
+   "source": "(^|\\W)M2 sources, industry pack and contradictions(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 self-assessment\"",
+   "source": "(^|\\W)M2 self-assessment(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 executive summary\"",
+   "source": "(^|\\W)M2 executive summary(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 module record\"",
+   "source": "(^|\\W)M2 module record(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M2 full report\"",
+   "source": "(^|\\W)M2 full report(?=\\W|$)",
+   "flags": "i"
+  },
+  {
    "why": "step label \"M2 Market review gate\"",
    "source": "(^|\\W)M2 Market review gate(?=\\W|$)",
    "flags": "i"
@@ -317,6 +357,46 @@
    "flags": "i"
   },
   {
+   "why": "step label \"M3 foundation, product and storyline on the record's form\"",
+   "source": "(^|\\W)M3 foundation, product and storyline on the record's form(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 strategic alternatives, why now and architecture\"",
+   "source": "(^|\\W)M3 strategic alternatives, why now and architecture(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 tracks, objectives and founder capacity on the record's form\"",
+   "source": "(^|\\W)M3 tracks, objectives and founder capacity on the record's form(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 customer journey stages and hand-offs\"",
+   "source": "(^|\\W)M3 customer journey stages and hand-offs(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 self-assessment\"",
+   "source": "(^|\\W)M3 self-assessment(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 executive summary\"",
+   "source": "(^|\\W)M3 executive summary(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 module record\"",
+   "source": "(^|\\W)M3 module record(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M3 full report\"",
+   "source": "(^|\\W)M3 full report(?=\\W|$)",
+   "flags": "i"
+  },
+  {
    "why": "step label \"M3 Strategy review gate\"",
    "source": "(^|\\W)M3 Strategy review gate(?=\\W|$)",
    "flags": "i"
@@ -399,6 +479,51 @@
   {
    "why": "step label \"Brand chapter writer\"",
    "source": "(^|\\W)Brand chapter writer(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 insights, discovery, identity and prism on the record's form\"",
+   "source": "(^|\\W)M4 insights, discovery, identity and prism on the record's form(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 essence, architecture and communication on the record's form\"",
+   "source": "(^|\\W)M4 essence, architecture and communication on the record's form(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 growth phases, manual, consistency and hypotheses on the record's form\"",
+   "source": "(^|\\W)M4 growth phases, manual, consistency and hypotheses on the record's form(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 Layer 9: investor and partner narratives\"",
+   "source": "(^|\\W)M4 Layer 9: investor and partner narratives(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 journey proof, conflicts, risks and open items\"",
+   "source": "(^|\\W)M4 journey proof, conflicts, risks and open items(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 self-assessment\"",
+   "source": "(^|\\W)M4 self-assessment(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 executive summary\"",
+   "source": "(^|\\W)M4 executive summary(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 module record\"",
+   "source": "(^|\\W)M4 module record(?=\\W|$)",
+   "flags": "i"
+  },
+  {
+   "why": "step label \"M4 full report\"",
+   "source": "(^|\\W)M4 full report(?=\\W|$)",
    "flags": "i"
   },
   {
@@ -568,15 +693,24 @@
   "e1.brand.design_manual",
   "e1.brand.discovery",
   "e1.brand.essence",
+  "e1.brand.executive_summary",
   "e1.brand.gate",
   "e1.brand.ghost_storyline",
   "e1.brand.growth_phases",
   "e1.brand.hypotheses",
   "e1.brand.identity_platform",
+  "e1.brand.journey_proof",
+  "e1.brand.module_report",
   "e1.brand.ovv_gate",
   "e1.brand.prism",
   "e1.brand.recognition_moment",
+  "e1.brand.record",
+  "e1.brand.record_expression",
+  "e1.brand.record_identity",
+  "e1.brand.record_manual",
   "e1.brand.report",
+  "e1.brand.scoring",
+  "e1.brand.triple_track",
   "e1.diagnose.anchor_qs",
   "e1.diagnose.capital_readiness",
   "e1.diagnose.causal_chain",
@@ -608,15 +742,23 @@
   "e1.market.cross_side_reach",
   "e1.market.ecosystem_universe",
   "e1.market.entry_map",
+  "e1.market.executive_summary",
   "e1.market.gate",
   "e1.market.hypotheses",
   "e1.market.icp",
+  "e1.market.mapping_bridge",
+  "e1.market.module_report",
   "e1.market.offering_inventory",
+  "e1.market.record",
+  "e1.market.record_core",
   "e1.market.report",
+  "e1.market.scoring",
   "e1.market.segment_universe",
   "e1.market.sizing",
+  "e1.market.source_review",
   "e1.market.trends",
   "e1.market.vpc",
+  "e1.market.win_loss",
   "e1.package.coherence",
   "e1.package.freeze_gate",
   "e1.package.publish_gate",
@@ -625,21 +767,29 @@
   "e1.package.scoring",
   "e1.package.strategy_package",
   "e1.package.synthesis_report",
+  "e1.strategy.alternatives",
   "e1.strategy.capital_strategy",
   "e1.strategy.dual_output",
   "e1.strategy.ecosystem_strategy",
   "e1.strategy.eight_questions",
+  "e1.strategy.executive_summary",
+  "e1.strategy.fbcc",
   "e1.strategy.gate",
   "e1.strategy.growth_plan",
   "e1.strategy.gtm",
   "e1.strategy.hypotheses",
+  "e1.strategy.journey_layer",
   "e1.strategy.marketing_mix",
+  "e1.strategy.module_report",
   "e1.strategy.north_star",
   "e1.strategy.objectives",
   "e1.strategy.offer_architecture",
   "e1.strategy.product_usp",
+  "e1.strategy.record",
+  "e1.strategy.record_core",
   "e1.strategy.report",
   "e1.strategy.roadmap",
+  "e1.strategy.scoring",
   "e1.strategy.segment_plays",
   "e1.strategy.synthesis",
   "ecosystem_readiness_diagnostic",

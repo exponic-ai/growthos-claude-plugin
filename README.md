@@ -1,31 +1,23 @@
-# Growth OS for Claude Code
+# Growth OS by Exponic
 
-This plugin connects Claude Code to Growth OS by Exponic. It adds the Growth OS connector and a short skill for reading your company's Growth OS work: strategy, board preparation, deliverables, approvals waiting, campaign status, Grade and funding route. Every tool the skill uses only reads.
+This plugin connects Claude to Growth OS by Exponic. It adds the Growth OS connector and two short skills:
 
-## Install
+- **Read:** your company's Growth OS work: strategy, board preparation, deliverables, approvals waiting, campaign status, Grade and funding route. This skill only reads.
+- **Answer a card:** when a Growth OS step waits for you, Claude drafts the answer, shows it to you, and sends it when you say yes. Growth OS then checks it.
 
-```
-/plugin marketplace add exponic-ai/growthos-claude-plugin
-/plugin install exponic-growth-os@exponic
-```
+## Get started
 
-Or add only the connector:
-
-```
-claude mcp add --transport http growthos https://agent.exponic.ai/mcp
-```
-
-## Sign in
-
-Run `/mcp` in Claude Code, pick `growthos`, and sign in with your Exponic account. You see only the tools you have allowed in your Exponic settings.
+1. Install the plugin from Claude's plugin directory.
+2. Connect **Growth OS** under Connectors on the plugin's page and sign in with your Exponic account. You see only the tools you have allowed in your Exponic settings.
+3. Ask, for example: "What does Growth OS say about our funding route?"
 
 ## Cost and payment
 
-Reading costs nothing extra. Payment for Growth OS itself is handled on exponic.ai. Approvals are given by a named person on exponic.ai, never from Claude.
+Reading costs nothing extra. Payment for Growth OS itself is handled on the Exponic website. Approvals are given by a named person in Growth OS, never from Claude.
 
-## Privacy
+## Data
 
-https://exponic.ai/legal/privacy
+Growth OS shows you only the workspaces your Exponic account may reach. Each use of a tool leaves one log line naming the tool, the workspace and the person. An answer you send is stored in your Growth OS workspace. The privacy policy is linked from the plugin's page in the directory.
 
 ## Licence
 
